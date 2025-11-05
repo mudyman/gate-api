@@ -1,0 +1,5 @@
+{
+  "name": "Gate.io Order Book Viewer",
+  "description": "An application to view real-time order book data from the Gate.io API. It also serves as a demonstration of CORS policy limitations when accessing crypto exchange APIs directly from a web browser.",
+  "requestFramePermissions": []
+}
